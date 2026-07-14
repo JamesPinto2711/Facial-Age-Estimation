@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Debug
+backend/cropped_face.jpg
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+.DS_Store
