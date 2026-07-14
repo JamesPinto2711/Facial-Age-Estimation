@@ -1,0 +1,10 @@
+torch
+torchvision
+timm
+ultralytics
+opencv-python
+pillow
+numpy
+fastapi
+uvicorn
+python-multipart
